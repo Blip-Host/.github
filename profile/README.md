@@ -57,7 +57,9 @@ Add a deploy button to any Discord bot repository so server owners can launch it
 | **Pixel Emerald** *(default)* | [![1-Click Deploy on Blip Host](https://bliphost.com/img/badges/deploy.svg)](https://bliphost.com/deploy) |
 | **Modern Dark / Light** | <a href="https://bliphost.com/deploy"><img src="https://bliphost.com/img/badges/deploy-dark.svg" alt="1-Click Deploy on Blip Host (Dark)" width="176" height="46" /></a> &nbsp; <a href="https://bliphost.com/deploy"><img src="https://bliphost.com/img/badges/deploy-light.svg" alt="1-Click Deploy on Blip Host (Light)" width="176" height="46" /></a> |
 | **Modern Amethyst** | [![1-Click Deploy on Blip Host](https://bliphost.com/img/badges/deploy-amethyst.svg)](https://bliphost.com/deploy) |
-| **Shields `for-the-badge`** | [![1-Click Deploy on Blip Host](https://bliphost.com/img/badges/deploy-for-the-badge.svg)](https://bliphost.com/deploy) |
+| **Modern Shield `for-the-badge`** | [![1-Click Deploy on Blip Host](https://bliphost.com/img/badges/deploy-for-the-badge.svg)](https://bliphost.com/deploy) |
+| **Traditional "GitHub" style badge** *(for partnered bots &amp; communities)* | [![Partnered with Blip Host](https://bliphost.com/img/badges/deploy-shields.svg)](https://bliphost.com) |
 | **Partner Badge** *(for partnered bots &amp; communities)* | [![Partnered with Blip Host](https://bliphost.com/img/badges/partner.svg)](https://bliphost.com) |
+| **Partner Shield** *(for partnered bots &amp; communities)* | [![Partnered with Blip Host](https://bliphost.com/img/badges/partner-shields.svg)](https://bliphost.com) |
 
 See **[bliphost.com/brand](https://bliphost.com/brand)** for all badge styles (SVG & PNG), HTML/BBCode snippets, referral link helpers, mascots, and brand colors.
